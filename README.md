@@ -1,62 +1,80 @@
-# Pirate-Themed 2D Top-Down Game
+# 2D Pirate Game (C++ / SDL2)
 
-A 2D top-down pirate-themed game written in **C/C++** using **SDL2**.
+A top-down 2D pirate-themed game written in C++ using SDL2.
 
-This project was developed to practise core software development skills,
-including game loops, input handling, rendering, basic collision detection,
-enemy behaviour, and manual memory management. It also helped strengthen my
-understanding of pointers, object lifetimes, and maintaining a larger codebase.
+This was a personal learning project focused on building a complete game from scratch. The goal was to practise core systems programming skills including game loops, input handling, rendering, collision detection, animation, and managing a larger C++ codebase.
 
 ---
+
+## Screenshots
+
+![Game With Debug boxes drawn](Assets/c++1.png)
+![Slashing sword](Assets/c++2.png)
+![Shooting Gun](Assets/c++3.png)
+![Different coloured outfits](Assets/c++4.png)
+![Different outfit styles](Assets/c++5.png)
 
 ## Features
-- Top-down player movement
+
+- Top-down player movement and controls
 - Keyboard and mouse input handling
 - Basic collision detection
-- Simple enemy movement and attack behaviour
-- 2D rendering using SDL2
-- Movement, attack, and visual effect animations
-- Over 200 unique animations loaded dynamically
-- Projectile system with tracking
+- Enemy movement and attack behaviour
+- Projectile system
+- Camera system
+- Tile-based map
+- Animation system (200+ animations loaded dynamically)
+- Audio support
+- ImGui integration for debugging tools
+- Basic in-game editor tools
 
 ---
 
-## Technologies Used
-- C
-- C++
+## Technologies
+
+- C / C++
 - SDL2
 - SDL_image
 - SDL_mixer
 - ImGui
+- Visual Studio
 
 ---
 
-## Building and Running Requirements
-- C++ compiler
-- Windows platform
+## Building & Running
 
-**Note:** All required dependencies and third-party libraries are included in the repository.
+- Platform: Windows
+- Open `SDL-Pirate-Game.sln` in Visual Studio
+- All required libraries and DLLs are included in the repository
+
+---
+
+## Project Structure
+
+The codebase is organised into modular components, including:
+
+- Game loop and core systems
+- Player and NPC controllers
+- Rendering and texture management
+- Collision and movement
+- Animation and sprite systems
+- Map and tile handling
+- Audio
+- Debug / editor tools
 
 ---
 
 ## What I Learned
+
 - Implementing and managing a real-time game loop
-- Handling keyboard and mouse input
-- Working effectively with pointers
-- Understanding object lifetimes and avoiding memory leaks
-- Structuring and maintaining a larger C/C++ codebase
-- Effectively using Visual Studio as a development environment
-- Dynamically loading large quantities of assets
-- Adding and linking external libraries
-- Implementing basic collision detection
+- Working with pointers and object lifetimes in C++
+- Structuring and maintaining a larger codebase
+- Handling input, rendering, and basic physics/collision
+- Dynamically loading and managing large numbers of assets
+- Integrating third-party libraries (SDL2 family + ImGui)
 
 ---
 
-## Future Improvements
-- Refactor code for improved readability and structure
-- Add more documentation and in-code comments
-- Improve enemy AI behaviour (potentially using A* pathfinding)
-- Make the project easier to build (e.g. add a build system)
-- Add friendly NPCs to enable group combat
-- Introduce ships and ship battles
-- Create a map editor using ImGui
+## Notes
+
+This project was built primarily for learning purposes. While the core systems are functional, the code prioritises experimentation and feature implementation over production-level polish and architecture.
